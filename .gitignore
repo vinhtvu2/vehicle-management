@@ -1,0 +1,14 @@
+# Compressed archives (backups/distribution)
+*.tar.gz
+*.zip
+
+# Sensitive documents
+*.pdf
+receipts/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/

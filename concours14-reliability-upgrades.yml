@@ -1,0 +1,448 @@
+---
+# Planned Upgrades & Improvements
+# 2008 Kawasaki Concours 14 (GTR1400)
+
+research:
+  title: "Reliability & Comfort Upgrades for 2008 Concours 14"
+  date_started: 2026-03-02
+  vehicle: 2008-kawasaki-concours14
+  category: upgrades
+  
+  objective: |
+    Identify and prioritize upgrades to improve:
+    1. Long-term reliability
+    2. Rider comfort for touring
+    3. Safety and visibility
+    4. Overall functionality
+    
+    Focus on proven, high-value modifications that address
+    common Concours 14 issues and enhance the touring experience.
+    
+  budget:
+    total_budget: 1500
+    immediate_phase: 500
+    future_phase: 1000
+    
+# HIGH PRIORITY - Safety & Reliability
+
+high_priority_upgrades:
+  
+  - name: "Stainless Steel Brake Lines"
+    category: safety
+    priority: HIGH
+    estimated_cost: 180-220
+    
+    purpose: |
+      Replace rubber brake lines with braided stainless steel.
+      Improves brake feel, reduces expansion, better modulation.
+      Important for heavy sport-touring bike.
+      
+    options:
+      - brand: "Galfer"
+        part_number: "FK003D526"
+        price: 200
+        notes: "Popular choice, DOT approved"
+        
+      - brand: "Spiegler"
+        part_number: "TBD"
+        price: 220
+        notes: "Premium quality, excellent reputation"
+        
+      - brand: "HEL Performance"
+        part_number: "TBD"
+        price: 180
+        notes: "Good value, custom colors available"
+        
+    installation:
+      difficulty: moderate
+      time: 2 hours
+      shop_cost: 100-150
+      notes: "MUST bleed system thoroughly. Consider shop install."
+      
+    decision_factors:
+      - "All brands are high quality"
+      - "Galfer most common, easiest to find"
+      - "Spiegler if you want premium"
+      - "HEL if on budget"
+      
+    status: research
+    
+  - name: "LED Headlight Bulb Upgrade"
+    category: visibility
+    priority: HIGH
+    estimated_cost: 60-100
+    
+    purpose: |
+      Replace halogen H4 bulb with LED for better visibility.
+      Significant improvement in light output and color temperature.
+      Safer for night riding and touring.
+      
+    options:
+      - brand: "Auxbeam H4 LED"
+        price: 60
+        lumens: 8000
+        notes: "Budget option, good reviews"
+        
+      - brand: "Hikari H4 LED"
+        price: 80
+        lumens: 10000
+        notes: "Mid-range, excellent beam pattern"
+        
+      - brand: "JW Speaker Adaptive H4"
+        price: 250
+        lumens: 8000
+        notes: "Premium, adaptive beam, expensive"
+        
+    installation:
+      difficulty: easy
+      time: 0.5 hours
+      notes: "Direct replacement, may need cooling fan clearance check"
+      
+    status: research
+    
+  - name: "Frame Sliders"
+    category: protection
+    priority: HIGH
+    estimated_cost: 120-180
+    
+    purpose: |
+      Protect fairings and engine in event of drop or slide.
+      Essential for expensive sport-touring bike.
+      Pays for itself if you drop it once.
+      
+    options:
+      - brand: "T-Rex Racing"
+        price: 150
+        notes: "Most popular, no frame cutting required"
+        
+      - brand: "Shogun"
+        price: 120
+        notes: "Budget option, solid construction"
+        
+      - brand: "Woodcraft"
+        price: 180
+        notes: "Premium, very low profile"
+        
+    installation:
+      difficulty: easy
+      time: 1 hour
+      notes: "Bolt-on installation, no cutting"
+      
+    status: research
+    
+# MEDIUM PRIORITY - Comfort & Usability
+
+medium_priority_upgrades:
+  
+  - name: "Aftermarket Windscreen"
+    category: comfort
+    priority: MEDIUM
+    estimated_cost: 120-200
+    
+    purpose: |
+      Stock windscreen causes buffeting for most riders.
+      Taller/wider screen dramatically improves touring comfort.
+      One of THE most recommended upgrades for Concours 14.
+      
+    options:
+      - brand: "Cal-Sci"
+        model: "Tall +4 inch"
+        price: 170
+        notes: "Most popular, excellent wind protection"
+        
+      - brand: "MRA Touring"
+        price: 180
+        notes: "Wider than stock, adjustable"
+        
+      - brand: "Puig Touring"
+        price: 130
+        notes: "Budget option, good reviews"
+        
+    installation:
+      difficulty: easy
+      time: 0.5 hours
+      notes: "Uses stock mounting points"
+      
+    rider_note: |
+      Rider height matters! Tall riders (6'+) benefit from +4-6 inch.
+      Average height (5'8"-5'11") may prefer +2-4 inch.
+      Test ride before buying if possible.
+      
+    status: high_interest
+    
+  - name: "Bar Risers"
+    category: ergonomics
+    priority: MEDIUM
+    estimated_cost: 100-150
+    
+    purpose: |
+      Raise handlebars 1-2 inches for more upright position.
+      Reduces wrist/shoulder strain on long rides.
+      May require longer cables/lines.
+      
+    options:
+      - brand: "Helibars"
+        height: "1.5 inch rise"
+        price: 140
+        notes: "Popular, may need longer cables"
+        
+      - brand: "Rox Speed FX Risers"
+        height: "Adjustable 1-2 inch"
+        price: 120
+        notes: "Adjustable, good value"
+        
+    installation:
+      difficulty: moderate
+      time: 2 hours
+      notes: "Check cable routing, may need extensions"
+      
+    status: consider_later
+    
+  - name: "Aftermarket Seat"
+    category: comfort
+    priority: MEDIUM
+    estimated_cost: 350-500
+    
+    purpose: |
+      Stock seat is adequate for short rides, harsh for touring.
+      Custom seat transforms long-distance comfort.
+      Expensive but worth it for serious touring.
+      
+    options:
+      - brand: "Corbin"
+        model: "Gunfighter"
+        price: 450
+        notes: "Firm, supportive, excellent for long days"
+        
+      - brand: "Sargent"
+        model: "World Sport"
+        price: 400
+        notes: "Middle firmness, good all-around"
+        
+      - brand: "Rick Mayer"
+        model: "Custom"
+        price: 500
+        notes: "100% custom to your body, long wait time"
+        
+    installation:
+      difficulty: easy
+      time: 0.1 hours
+      notes: "Direct bolt-on replacement"
+      
+    decision_note: |
+      This is very personal. Corbin is popular but firm.
+      Sargent is middle ground. Rick Mayer is custom-fitted.
+      Consider this after you've ridden stock seat for a while.
+      
+    status: future_upgrade
+    
+  - name: "GPS/Phone Mount"
+    category: utility
+    priority: MEDIUM
+    estimated_cost: 60-120
+    
+    purpose: |
+      Secure mounting for GPS or smartphone.
+      Essential for touring and navigation.
+      
+    options:
+      - brand: "RAM Mounts X-Grip"
+        price: 60
+        notes: "Universal, very popular, proven reliable"
+        
+      - brand: "Quad Lock"
+        price: 80
+        notes: "Phone-specific cases, very secure"
+        
+      - brand: "SP Connect"
+        price: 90
+        notes: "Twist-lock system, vibration dampened"
+        
+    installation:
+      difficulty: easy
+      time: 0.5 hours
+      notes: "Various mounting locations (mirror, handlebar, etc)"
+      
+    status: needed_soon
+    
+# LOWER PRIORITY - Nice to Have
+
+lower_priority_upgrades:
+  
+  - name: "Auxiliary Driving Lights"
+    category: visibility
+    priority: LOW
+    estimated_cost: 250-400
+    
+    purpose: |
+      Additional lighting for visibility and safety.
+      Popular farkle for touring bikes.
+      Significantly improves being seen by cars.
+      
+    options:
+      - brand: "Denali D4"
+        price: 300
+        lumens: 3200
+        notes: "Popular choice, proven quality"
+        
+      - brand: "Clearwater Erica"
+        price: 250
+        lumens: 3000
+        notes: "Compact, well-regarded"
+        
+    installation:
+      difficulty: moderate
+      time: 3 hours
+      notes: "Wiring required, fuse tap, relay recommended"
+      
+    status: maybe_later
+    
+  - name: "Heated Grips"
+    category: comfort
+    priority: LOW
+    estimated_cost: 80-120
+    
+    purpose: |
+      Extend riding season into cold weather.
+      Makes significant difference below 50°F.
+      
+    options:
+      - brand: "Oxford Premium"
+        price: 90
+        notes: "Most popular, 5-level control"
+        
+      - brand: "Koso Apollo"
+        price: 110
+        notes: "Premium, very thin, great heat"
+        
+    installation:
+      difficulty: moderate
+      time: 2 hours
+      notes: "Requires wiring, switched power circuit"
+      
+    status: seasonal_consideration
+    
+  - name: "Luggage/Panniers"
+    category: utility
+    priority: LOW
+    estimated_cost: 200-600
+    
+    purpose: |
+      Hard luggage for touring capability.
+      GIVI and SW-Motech popular choices.
+      
+    note: |
+      Research this later when planning specific trips.
+      Wide range of options and prices.
+      
+    status: future
+
+# ESSENTIAL - Basic Maintenance Items
+
+essential_items:
+  
+  - name: "Battery Tender/Maintainer"
+    cost: 40
+    priority: ESSENTIAL
+    notes: "Keep battery healthy during storage"
+    
+  - name: "Rear Paddock Stand"
+    cost: 80
+    priority: ESSENTIAL
+    notes: "For maintenance, chain service, storage"
+    
+  - name: "Quality Chain Lube"
+    cost: 15
+    priority: ESSENTIAL
+    notes: "DuPont, Motul, or similar"
+    
+  - name: "Tire Pressure Gauge"
+    cost: 20
+    priority: ESSENTIAL
+    notes: "Check pressure regularly"
+    
+# DECISION MATRIX
+
+immediate_purchases:
+  budget: 500
+  recommended:
+    1:
+      item: "Stainless steel brake lines"
+      cost: 200
+      reason: "Safety, significant improvement"
+      
+    2:
+      item: "LED headlight"
+      cost: 80
+      reason: "Safety, visibility"
+      
+    3:
+      item: "Frame sliders"
+      cost: 150
+      reason: "Protection, cheap insurance"
+      
+    4:
+      item: "Essential items (tender, stand, etc)"
+      cost: 155
+      reason: "Needed for proper maintenance"
+      
+  total: 585
+  notes: "Slightly over $500 budget but all high-value items"
+  
+next_phase:
+  budget: 1000
+  recommended:
+    1:
+      item: "Aftermarket windscreen"
+      cost: 170
+      reason: "Huge comfort improvement for touring"
+      
+    2:
+      item: "GPS mount"
+      cost: 80
+      reason: "Essential for navigation"
+      
+    3:
+      item: "Aftermarket seat"
+      cost: 450
+      reason: "Worth it for serious touring"
+      
+    4:
+      item: "Bar risers (if needed)"
+      cost: 120
+      reason: "Ergonomics, comfort"
+      
+  total: 820
+  remaining: 180
+  notes: "Reserve remainder for unexpected needs or sales"
+
+# ADDITIONAL NOTES
+
+community_resources:
+  - name: "Concours Owners Group (COG)"
+    url: "https://www.concours.org"
+    notes: "Excellent forum, technical info, used parts"
+    
+  - name: "Ninja250.org Forums"
+    notes: "Has Concours section, good technical info"
+    
+  - name: "ZRXOA.org"
+    notes: "Kawasaki enthusiast site, helpful community"
+    
+vendor_recommendations:
+  - "RevZilla - Good prices, free shipping, excellent service"
+  - "BikeBandit - OEM parts diagrams, fair prices"
+  - "CycleGear - Local if you need it now"
+  - "eBay - Used parts, but buyer beware"
+  
+notes: |
+  Focus on safety and reliability first (brakes, lights, protection).
+  Then comfort (windscreen is #1 most recommended upgrade).
+  Finally convenience (GPS, lighting, luggage).
+  
+  Don't go crazy on farkles before addressing the basic service
+  needs. A well-maintained stock bike is better than a neglected
+  bike with $2k in accessories.
+  
+  Join COG forum - incredibly helpful community for Concours-
+  specific advice, used parts, and regional riding groups.

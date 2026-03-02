@@ -1,0 +1,162 @@
+---
+# 2008 Kawasaki Concours 14 (GTR1400)
+# Sport-touring motorcycle - purchased with 36k miles
+
+vehicle:
+  identification:
+    year: 2008
+    make: Kawasaki
+    model: Concours 14
+    model_code: GTR1400
+    vin: "TBD"  # Update with actual VIN
+    license_plate: "TBD"
+    color: TBD
+    
+  acquisition:
+    purchase_date: 2026-03-02  # Update with actual date
+    purchase_price: 0.00  # Update with actual price
+    purchase_mileage: 36000
+    purchase_location: "TBD"
+    purchase_type: used
+    
+  specifications:
+    engine: "1,352cc inline-4"
+    displacement_cc: 1352
+    horsepower: "~140 HP"
+    transmission: "6-speed"
+    drivetrain: "Chain"
+    fuel_type: gasoline
+    fuel_capacity_gallons: 5.8
+    fuel_octane: "Regular 87+ recommended"
+    curb_weight_lbs: 639
+    
+  current_status:
+    status: active
+    current_mileage: 36000
+    last_updated: 2026-03-02
+    location: "Garage"
+    condition: "Needs full service and tune-up"
+    
+  ownership:
+    owner: "Primary Owner"
+    co_owner: null
+    title_status: clean  # Update if different
+    lien_holder: null
+    
+  usage:
+    primary_use: sport_touring
+    estimated_annual_miles: 5000  # Update based on riding plans
+    typical_conditions: mixed
+    riding_style: "Sport touring / long distance"
+    
+  notes: |
+    Purchased with 36,000 miles. Higher mileage sport-touring bike
+    that needs comprehensive service and maintenance to ensure
+    reliability.
+    
+    Known Concours 14 issues to watch:
+    - Valve clearance needs checking at this mileage
+    - Front fork seals may need attention
+    - Throttle body sync critical for smooth running
+    - Final drive spline lubrication (every 6k miles)
+    - Stock windscreen often inadequate (common upgrade)
+    
+    This generation (2008-2010) is pre-Gen II, no traction control
+    or ride modes. Simpler electronics, easier to maintain.
+
+# Maintenance intervals in miles
+maintenance_schedule:
+  oil_change: 4000  # Conservative for sport touring
+  valve_clearance_check: 15000
+  air_filter: 6000
+  spark_plugs: 8000
+  coolant_change: 24000  # Or 2 years
+  brake_fluid: 12000  # Or annually
+  fork_oil: 18000
+  final_drive_oil: 6000
+  chain_maintenance: 500  # Clean, lube, adjust
+  throttle_body_sync: 15000
+  
+# Immediate service needs at 36k miles
+immediate_service_needs:
+  critical:
+    - "Complete fluid change (oil, brake, coolant, fork, final drive)"
+    - "Valve clearance check and adjustment"
+    - "Spark plug replacement"
+    - "Air filter replacement"
+    - "Throttle body synchronization"
+    - "Brake system inspection"
+    
+  important:
+    - "Fork seal inspection"
+    - "Chain tension and condition"
+    - "Tire condition and age check"
+    - "Battery load test"
+    - "Electrical system check"
+    
+  recommended:
+    - "Full inspection of all hoses and lines"
+    - "Brake pad measurement"
+    - "Suspension sag check"
+    - "Wheel bearing check"
+
+# Common upgrades for reliability and comfort
+recommended_upgrades:
+  reliability:
+    - "Stainless steel brake lines (better braking)"
+    - "Frame sliders (protection)"
+    - "Battery tender/maintainer"
+    - "Quality chain and sprockets"
+    
+  comfort:
+    - "Aftermarket windscreen (Cal-Sci, MRA, etc)"
+    - "Bar risers for better ergonomics"
+    - "Aftermarket seat (Corbin, Sargent)"
+    - "Grip puppies or heated grips"
+    
+  visibility:
+    - "LED headlight bulb upgrade"
+    - "Auxiliary driving lights"
+    - "LED turn signals"
+    
+  touring:
+    - "GPS mount"
+    - "USB charging ports"
+    - "Luggage/panniers"
+    - "Tank bag"
+  
+# Known issues for this model year
+known_issues:
+  - issue: "Valve clearance tightening"
+    severity: high
+    description: "Valves tend to tighten over time, check at 15k intervals"
+    
+  - issue: "Throttle body sync"
+    severity: medium
+    description: "Can develop rough idle if not synced regularly"
+    
+  - issue: "Final drive splines"
+    severity: high
+    description: "MUST lubricate splines every 6k miles or risk failure"
+    
+  - issue: "Ground spider connector"
+    severity: medium
+    description: "Can corrode, causing electrical gremlins"
+    
+  - issue: "Stock windscreen buffeting"
+    severity: low
+    description: "Aftermarket screen highly recommended for comfort"
+
+documents:
+  title: "documents/concours-title.pdf"
+  registration: "documents/concours-registration.pdf"
+  manual: "documents/concours-owners-manual.pdf"
+  service_manual: "documents/concours-service-manual.pdf"
+  
+tags:
+  - sport-touring
+  - inline-4
+  - shaft-drive
+  - high-mileage
+  - needs-service
+  - kawasaki

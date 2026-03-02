@@ -1,0 +1,305 @@
+---
+# 36,000 Mile Full Service Schedule
+# 2008 Kawasaki Concours 14 (GTR1400)
+
+schedule:
+  vehicle: 2008-kawasaki-concours14
+  current_mileage: 36000
+  service_type: major_service
+  last_updated: 2026-03-02
+  status: not_started
+  
+  overview: |
+    Comprehensive service required for 36k mile Concours 14.
+    This is a CRITICAL service interval due to:
+    - Valve clearance check/adjustment required
+    - All fluids need changing
+    - High-wear components need inspection/replacement
+    
+    Estimated total cost: $800-1,200 (DIY) or $1,500-2,500 (shop)
+    Estimated time: 2-3 days DIY, 1 week at shop
+  
+  critical_services:
+    - service: "Valve Clearance Check & Adjustment"
+      type: inspection_adjustment
+      priority: CRITICAL
+      due_mileage: 36000
+      interval_miles: 15000
+      estimated_cost_diy: 0
+      estimated_cost_shop: 400
+      estimated_time_hours: 4
+      difficulty: expert
+      notes: |
+        CRITICAL at this mileage. Concours valves tend to tighten.
+        Requires feeler gauges, service manual, shims if needed.
+        If you're not experienced, take to shop - this is crucial.
+        Improper adjustment can damage engine.
+      parts_needed:
+        - "Valve cover gaskets (x2)"
+        - "Shims (if adjustment needed - various sizes)"
+        - "Valve cover bolts (if damaged)"
+      tools_required:
+        - "Feeler gauge set (metric)"
+        - "Torque wrench"
+        - "Service manual with specs"
+      specifications:
+        intake_clearance: "0.16-0.24mm"
+        exhaust_clearance: "0.23-0.31mm"
+        
+    - service: "Engine Oil & Filter Change"
+      type: fluid_change
+      priority: HIGH
+      due_mileage: 36000
+      interval_miles: 4000
+      estimated_cost_diy: 60
+      estimated_cost_shop: 100
+      estimated_time_hours: 0.5
+      difficulty: easy
+      notes: |
+        Use quality motorcycle-specific oil. Semi-synthetic or full
+        synthetic recommended for this engine.
+      parts_needed:
+        - "Engine oil (10W-40 motorcycle oil - 4.5 quarts)"
+        - "Oil filter (Kawasaki 16097-1003 or equivalent)"
+        - "Crush washer for drain bolt"
+      specifications:
+        oil_capacity: "4.5 quarts with filter"
+        oil_spec: "JASO MA or MA2 rated"
+        filter_torque: "17 lb-ft"
+        
+    - service: "Brake Fluid Flush (Front & Rear)"
+      type: fluid_change
+      priority: HIGH
+      due_mileage: 36000
+      interval_miles: 12000
+      estimated_cost_diy: 40
+      estimated_cost_shop: 100
+      estimated_time_hours: 1.5
+      difficulty: moderate
+      notes: |
+        Brake fluid absorbs moisture over time. At 36k miles,
+        almost certainly needs complete flush. Use DOT 4 only.
+        Must bleed properly to avoid spongy brakes.
+      parts_needed:
+        - "DOT 4 brake fluid (1 liter)"
+        - "Bleeder nipple caps (if damaged)"
+      tools_required:
+        - "Brake bleeder kit or clear tubing"
+        - "8mm wrench for bleeders"
+        - "Turkey baster or fluid evacuator"
+        
+    - service: "Coolant Flush & Replace"
+      type: fluid_change
+      priority: HIGH
+      due_mileage: 36000
+      interval_miles: 24000
+      estimated_cost_diy: 50
+      estimated_cost_shop: 90
+      estimated_time_hours: 1.5
+      difficulty: moderate
+      notes: |
+        Check for leaks while draining. Inspect all hoses.
+        Use pre-mixed coolant to ensure proper 50/50 ratio.
+        Must burp air from system properly.
+      parts_needed:
+        - "Pre-mixed coolant (2 gallons)"
+        - "Radiator drain bolt washer"
+      specifications:
+        capacity: "Approx 1.5 gallons"
+        type: "Ethylene glycol, premixed 50/50"
+        
+    - service: "Spark Plug Replacement"
+      type: replacement
+      priority: HIGH
+      due_mileage: 36000
+      interval_miles: 8000
+      estimated_cost_diy: 80
+      estimated_cost_shop: 150
+      estimated_time_hours: 2
+      difficulty: moderate
+      notes: |
+        4 spark plugs. Access is somewhat difficult, tank must come off.
+        NGK CR9EIA-9 (iridium) recommended. Check gap before installing.
+        Anti-seize on threads, proper torque critical.
+      parts_needed:
+        - "Spark plugs NGK CR9EIA-9 (4x)"
+        - "Anti-seize compound"
+      specifications:
+        gap: "0.9mm (0.035 inch)"
+        torque: "18 lb-ft"
+        
+    - service: "Air Filter Replacement"
+      type: replacement
+      priority: HIGH
+      due_mileage: 36000
+      interval_miles: 6000
+      estimated_cost_diy: 45
+      estimated_cost_shop: 70
+      estimated_time_hours: 0.5
+      difficulty: easy
+      notes: |
+        Easy access. K&N washable filter is popular upgrade ($60)
+        but OEM paper filter works fine. Check airbox for debris.
+      parts_needed:
+        - "Air filter (Kawasaki OEM or K&N KA-1003)"
+      
+    - service: "Throttle Body Synchronization"
+      type: adjustment
+      priority: HIGH
+      due_mileage: 36000
+      interval_miles: 15000
+      estimated_cost_diy: 0
+      estimated_cost_shop: 150
+      estimated_time_hours: 1.5
+      difficulty: moderate
+      notes: |
+        MUST be done after valve adjustment. Requires sync tool
+        (manometer or CarbTune). Critical for smooth idle and
+        throttle response. Do this LAST after all other services.
+      tools_required:
+        - "Carbtune or 4-column manometer"
+        - "Small flathead screwdriver"
+        
+  important_services:
+    - service: "Fork Oil Change"
+      type: fluid_change
+      priority: MEDIUM
+      due_mileage: 36000
+      interval_miles: 18000
+      estimated_cost_diy: 120
+      estimated_cost_shop: 300
+      estimated_time_hours: 3
+      difficulty: advanced
+      notes: |
+        Fork oil likely original if never done. Degrades over time.
+        Improves handling significantly. Check seals while apart.
+        If seals are leaking, replace them too (+$40 parts).
+      parts_needed:
+        - "Fork oil (1 liter 10W or 15W)"
+        - "Fork seals (if leaking)"
+        - "Dust seals (if replacing seals)"
+      specifications:
+        oil_capacity_per_leg: "~650ml per leg"
+        oil_level: "125mm from top with fork compressed, no spring"
+        
+    - service: "Final Drive (Rear Diff) Oil Change"
+      type: fluid_change
+      priority: MEDIUM
+      due_mileage: 36000
+      interval_miles: 6000
+      estimated_cost_diy: 35
+      estimated_cost_shop: 80
+      estimated_time_hours: 0.5
+      difficulty: easy
+      notes: |
+        Easy service. Use SAE 80W-90 gear oil (NOT motorcycle oil).
+        Check magnetic drain plug for metal shavings (small amount normal).
+        Good time to inspect rear wheel spline condition.
+      parts_needed:
+        - "SAE 80W-90 gear oil (8 oz)"
+        - "Final drive fill/drain plug washers"
+      specifications:
+        capacity: "7 oz (200ml)"
+        
+    - service: "Brake Pad Inspection & Measurement"
+      type: inspection
+      priority: MEDIUM
+      estimated_cost_diy: 0
+      estimated_cost_shop: 0
+      estimated_time_hours: 0.5
+      difficulty: easy
+      notes: |
+        Measure pad thickness. Replace if less than 3mm.
+        Front brakes work harder, check those first.
+        If replacing, flush brake fluid while pads are out.
+      minimum_thickness: "3mm"
+      replacement_cost_diy: "~$80 front, $60 rear"
+      
+    - service: "Chain Inspection, Clean, Lube, Adjust"
+      type: maintenance
+      priority: MEDIUM
+      estimated_cost_diy: 20
+      estimated_cost_shop: 50
+      estimated_time_hours: 0.5
+      difficulty: easy
+      notes: |
+        Clean with kerosene, inspect for kinks/tight spots.
+        Lube with quality chain lube (DuPont, Motul, etc).
+        Adjust to proper tension. Check sprockets for wear.
+        If chain is stretched or sprockets are hooked, replace set.
+      specifications:
+        slack: "20-30mm at tightest point"
+        
+    - service: "Battery Test & Charge"
+      type: inspection
+      priority: MEDIUM
+      estimated_cost_diy: 0
+      estimated_cost_shop: 0
+      estimated_time_hours: 0.25
+      difficulty: easy
+      notes: |
+        Load test battery. Original battery likely dead by now.
+        Consider battery tender for storage. Yuasa YTX14-BS common.
+      replacement_cost: "$80-120 if needed"
+      
+  recommended_inspections:
+    - "All fluid lines and hoses (brake, coolant, fuel)"
+    - "Tire condition and age (tread depth, cracks, date codes)"
+    - "Wheel bearings (check for play)"
+    - "Steering head bearings (check for notchiness)"
+    - "Swingarm pivot bearings"
+    - "All lights and signals"
+    - "Clutch cable free play"
+    - "Throttle cable free play"
+    - "Brake lever and pedal free play"
+    - "Sidestand spring and switch"
+    - "Centerstand pivot and lubrication"
+    
+  cost_summary:
+    total_parts_diy: "~$450"
+    total_labor_shop: "$1,000-1,500"
+    total_diy: "$450-550"
+    total_shop: "$1,500-2,000"
+    
+  timeline:
+    diy_timeline: "2-3 full days"
+    shop_timeline: "1 week minimum"
+    
+  required_tools_diy:
+    basic:
+      - "Socket set (metric)"
+      - "Wrench set (metric)"
+      - "Torque wrench"
+      - "Oil drain pan"
+      - "Funnel"
+      
+    specialized:
+      - "Feeler gauge set (for valves)"
+      - "Carbtune or manometer (for throttle sync)"
+      - "Brake bleeder kit"
+      - "Fork oil level tool or ruler"
+      
+  priority_order:
+    1: "Valve clearance check (MUST BE FIRST)"
+    2: "All fluid changes (oil, brake, coolant, fork, final drive)"
+    3: "Spark plugs and air filter"
+    4: "Chain service"
+    5: "Throttle body sync (MUST BE LAST)"
+    6: "All inspections"
+    
+  notes: |
+    This is a MAJOR service interval. If budget is tight, prioritize:
+    1. Valve clearance check (CRITICAL - do not skip)
+    2. Oil change
+    3. Brake fluid
+    4. Spark plugs
+    
+    Everything else can wait a bit if needed, but valve clearance
+    cannot be skipped at this mileage.
+    
+    Consider finding a Concours 14 specialist or experienced sport-
+    touring mechanic if doing shop service. Not all shops understand
+    these bikes.
+    
+    DIY is very doable if you're mechanically inclined, but valve
+    adjustment requires precision and experience.
